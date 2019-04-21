@@ -17,6 +17,7 @@
   <li><a href="#OPTIONS">OPTIONS</a></li>
   <li><a href="#EXAMPLES">EXAMPLES</a></li>
   <li><a href="#REQUIREMENTS">REQUIREMENTS</a></li>
+  <li><a href="#SEE-ALSO">SEE ALSO</a></li>
   <li><a href="#AUTHOR">AUTHOR</a></li>
   <li><a href="#COPYRIGHT">COPYRIGHT</a></li>
   <li><a href="#LICENSE">LICENSE</a></li>
@@ -66,6 +67,10 @@
 <h1 id="REQUIREMENTS">REQUIREMENTS</h1>
 
 <p>Perl 5</p>
+
+<h1 id="SEE-ALSO">SEE ALSO</h1>
+
+<p><a href="https://github.com/jangcom/deployer">deployer on GitHub</a></p>
 
 <h1 id="AUTHOR">AUTHOR</h1>
 
